@@ -1,0 +1,88 @@
+[
+  {
+    "level_id": 1,
+    "level_width": 3000,
+    "platforms": [
+      {"x": 400, "y": 460, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 800, "y": 400, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 1200, "y": 450, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 1700, "y": 390, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 2300, "y": 440, "w": 120, "h": 30, "has_enemy": false}
+    ],
+    "ground_enemies": [800, 1800]
+  },
+  {
+    "level_id": 2,
+    "level_width": 4000,
+    "platforms": [
+      {"x": 300, "y": 480, "w": 150, "h": 30, "has_enemy": false},
+      {"x": 600, "y": 400, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 1000, "y": 320, "w": 200, "h": 30, "has_enemy": true},
+      {"x": 1500, "y": 450, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 2000, "y": 380, "w": 150, "h": 30, "has_enemy": true},
+      {"x": 2600, "y": 460, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 3200, "y": 400, "w": 120, "h": 30, "has_enemy": true}
+    ],
+    "ground_enemies": [500, 1200, 2000, 2800]
+  },
+  {
+    "level_id": 3,
+    "level_width": 4500,
+    "level_description": "Ритмічні стрибки — платформи йдуть сходами вгору та вниз",
+    "platforms": [
+      {"x": 400, "y": 480, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 600, "y": 400, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 800, "y": 320, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 1100, "y": 320, "w": 150, "h": 30, "has_enemy": false},
+      {"x": 1400, "y": 400, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 1600, "y": 480, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 2000, "y": 420, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 2400, "y": 350, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 2800, "y": 420, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 3300, "y": 460, "w": 150, "h": 30, "has_enemy": false},
+      {"x": 3700, "y": 380, "w": 100, "h": 30, "has_enemy": true}
+    ],
+    "ground_enemies": [700, 1500, 2200, 3000, 3800]
+  },
+  {
+    "level_id": 4,
+    "level_width": 5000,
+    "level_description": "Високі вежі — доводиться застрибувати дуже високо",
+    "platforms": [
+      {"x": 350, "y": 450, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 600, "y": 320, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 900, "y": 230, "w": 150, "h": 30, "has_enemy": false},
+      {"x": 1300, "y": 350, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 1600, "y": 460, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 1900, "y": 320, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 2200, "y": 220, "w": 120, "h": 30, "has_enemy": false},
+      {"x": 2600, "y": 330, "w": 150, "h": 30, "has_enemy": true},
+      {"x": 3000, "y": 450, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 3400, "y": 350, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 3900, "y": 250, "w": 150, "h": 30, "has_enemy": false},
+      {"x": 4400, "y": 400, "w": 120, "h": 30, "has_enemy": true}
+    ],
+    "ground_enemies": [400, 1000, 1700, 2400, 3100, 4200]
+  },
+  {
+    "level_id": 5,
+    "level_width": 5500,
+    "level_description": "Фінальний марафон — багато ворогів на землі та дрібні платформи під стелею",
+    "platforms": [
+      {"x": 400, "y": 450, "w": 80, "h": 30, "has_enemy": false},
+      {"x": 600, "y": 350, "w": 80, "h": 30, "has_enemy": false},
+      {"x": 800, "y": 250, "w": 80, "h": 30, "has_enemy": false},
+      {"x": 1100, "y": 350, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 1500, "y": 450, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 1900, "y": 450, "w": 100, "h": 30, "has_enemy": true},
+      {"x": 2300, "y": 350, "w": 80, "h": 30, "has_enemy": false},
+      {"x": 2600, "y": 250, "w": 150, "h": 30, "has_enemy": true},
+      {"x": 3100, "y": 350, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 3500, "y": 450, "w": 120, "h": 30, "has_enemy": true},
+      {"x": 4000, "y": 300, "w": 200, "h": 30, "has_enemy": true},
+      {"x": 4500, "y": 420, "w": 100, "h": 30, "has_enemy": false},
+      {"x": 4900, "y": 320, "w": 120, "h": 30, "has_enemy": true}
+    ],
+    "ground_enemies": [300, 700, 1200, 1600, 2100, 2500, 3000, 3400, 3800, 4300, 4800, 5100]
+  }
+]
